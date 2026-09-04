@@ -49,15 +49,19 @@ education:
     date: Sep. 2019 - Jul. 2023
 
 experience:
+  - name: DeepSeek Infra Team
+    logo: /assets/images/badges/deepseek.png
+    position: Engineering Intern, Infra for MLLM + RL
+    date: Jun. 2026 - present
   - name: RedNote Infra Team
     logo: /assets/images/badges/rednote.png
     position: RedStar Intern, Infra for Multimodal LLM + RL
     date: Sep. 2025 - May. 2026
-  - name: ByteDance Seed Multimodal Tream
+  - name: ByteDance Seed Multimodal Team
     logo: /assets/images/badges/bytedance.png
     position: TopSeed Intern, Data and Algorithm for MLLM + RL
     date: Apr. 2025 - Sep. 2025
-  - name: StepFun Infra Tream
+  - name: StepFun Infra Team
     logo: /assets/images/badges/stepfun.png
     position: Research Intern, Infra for LLM Training + RLHF
     date: Apr. 2024 - Apr. 2025
