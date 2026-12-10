@@ -65,6 +65,18 @@ experience:
     logo: /assets/images/badges/stepfun.png
     position: Research Intern, Infra for LLM Training + RLHF
     date: Apr. 2024 - Apr. 2025
+  - name: Alibaba
+    logo: /assets/images/badges/alibaba.png
+    position: Research Intern, Serverless GPU
+    date: Jun. 2023 - Apr. 2024
+  - name: MOQI
+    logo: /assets/images/badges/moqi.png
+    position: Research Intern, Vector Database and RAG
+    date: Oct. 2021 - Feb. 2023
+  - name: ByteDance AML
+    logo: /assets/images/badges/bytedance.png
+    position: Engineer Intern, Deep Learning Compiler (TVM)
+    date: Jun. 2021 - Sep. 2021
 
 awards:
   - name: NSFC Basic Research Program for Young Students (Principal Investigator)
